@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KlashRaick - LoreKeep</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/character.css">
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main class="character-page">
+        
+        <div class="fandom-header-wrapper">
+            <div class="fandom-title">
+                <img src="img/svg/Mineshield_logo.svg" alt="Mineshield" class="fandom-logo-img">
+                <h2>Майншилд вики</h2>
+            </div>
+        </div>
+
+             <!-- Меню (красная полоса) -->
+            <nav class="fandom-nav">
+                <a href="#">События</a>
+                <a href="#">Полезное</a>
+                <a href="#">Исследовать</a>
+                <a href="#">Mineshield</a>
+                <a href="#">Mineshield Academy</a>
+                <a href="#">Сообщество</a>
+                    
+                 <!-- Закладка внутри меню  -->
+                <a href="auth.html" class="bookmark-ribbon-right" title="Войдите, чтобы добавить в избранное">
+                     <img src="img/svg/favourites.svg" alt="Иконка" class="ribbon-icon">
+                </a>
+            </nav>
+
+        <div class="character-content">
+            <!-- Левая колонка, с карточкой персонажа-->
+            <aside class="char-sidebar">
+                <img src="img/png/KlashRaick.png" alt="KlashRaick" class="main-char-img">
+                
+                <h3>Сводка информации</h3>
+                <h4>Прозвища</h4>
+                <p class="char-nicknames">КлэшРейк, Клэш, Рейк, Микро Шиноби, Маленький Якудзёныш, КлешнеРейк, Карлик, Кешбек, Остальные.</p>
+
+                <h3>Участие</h3>
+                <!-- Выпадающие списки -->
+                <details class="char-details">
+                    <summary><h4>MineShield Academy I</h4></summary>
+                    <div class="details-content">
+                        <p>Объединения: Крайние</p>
+                    </div>
+                </details>
+                
+                <details class="char-details">
+                    <summary><h4>MineShield Academy II</h4></summary>
+                    <div class="details-content">
+                        <p>Объединения: Дальние, Совет Академии</p>
+                    </div>
+                </details>
+
+                <details class="char-details">
+                    <summary><h4>MineShield III</h4></summary>
+                    <div class="details-content">
+                        <p>Объединения: Якудза, Надзиратели+, Ямакаси</p>
+                    </div>
+                </details>
+
+                <details class="char-details">
+                    <summary><h4>MineShield: Моды</h4></summary>
+                    <div class="details-content">
+                        <p>Дополнительная информация о модах.</p>
+                    </div>
+                </details>
+
+                <details class="char-details">
+                    <summary><h4>MineShield IV</h4></summary>
+                    <div class="details-content">
+                        <p>Объединения: ГНДР, Ямакаси</p>
+                    </div>
+                </details>
+
+                <h3>Связанные персонажи</h3>
+                <p><a href="#" class="social-link">Хаос</a></p>
+
+                <h3>Социальные сети</h3>
+                <ul class="char-info-list social-list">
+                    <li><a href="#" class="social-link">YouTube</a></li>
+                    <li><a href="#" class="social-link">Twitch</a></li>
+                    <li><a href="#" class="social-link">Telegram</a></li>
+                    <li><a href="#" class="social-link">Discord</a></li>
+                </ul>
+
+                <details class="char-details">
+                    <summary><h3>Доп информация</h3></summary>
+                    <div class="details-content">
+                        <p>Здесь будет дополнительная информация.</p>
+                    </div>
+                </details>
+            </aside>
+
+            <!-- Правая колонка (Текст) -->
+            <section class="char-main-info">
+                <div class="char-header-title">
+                    <h1>KlashRaick</h1>
+                    <div class="char-tags">
+                        <span>#Участник Mineshield</span>
+                        <span>#Бывший Участник Mineshield Academy</span>
+                    </div>
+                        <div class="char-actions">
+                        <!-- Комментарии -->
+                        <a href="auth.html" title="Войдите, чтобы оставить комментарий">
+                            <img src="img/svg/Comments.svg" alt="Заметки" class="btn-icon">
+                        </a>
+                        
+                        <!-- Править -->
+                        <a href="auth.html" title="Войдите, чтобы редактировать статью" class="btn-edit">
+                            <img src="img/svg/pencil.svg" alt="Редактировать" class="btn-icon"> 
+                            <span>Править...</span>
+                        </a>
+                        
+                        <!-- Меню (три точки) -->
+                        <a href="auth.html" title="Войдите, чтобы открыть меню">
+                            <img src="img/svg/menu1.svg" alt="Меню" class="btn-icon">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="char-text">
+                    <p>KlashRaick (КлэшРейк, КлешРэйк) — участник третьего и четвёртого сезонов MineShield, ранее игравший на MineShield Academy.</p>
+                    <p>Он известен своим умением создавать масштабные и красивые проекты, а также тем, что вносил значительный вклад в организацию северных мероприятий. Отличался активностью, творческим подходом и большим количеством оригинальных идей, что сделало его заметной фигурой в комьюнити.</p>
+                </div>
+
+                <!-- Цитата -->
+                <div class="char-quote">
+                    <p>Долгое время Клэш жил ради других, пока не разочаровался в людях. Теперь он решил, что быть злодеем как минимум веселее. Уверенный в своей безнаказанности, он сеет хаос, словно это новый тренд. А может это просто его тёмная сторона устала от тишины?</p>
+                    <span>— MineShield, 2024 год</span>
+                </div>
+
+                <!-- Вкладки -->
+                <div class="char-tabs">
+                    <button class="active" data-target="graph-section">Граф отношений</button>
+                    <button data-target="facts-section">Интересные факты</button>
+                    <button data-target="community-section">Комьюнити</button>
+                </div>
+
+                <!-- Контент вкладки -->
+                <div class="char-tab-content">
+                    <div class="tab-header">
+                        <h3>Майншилд Академия I</h3>
+                        <div class="tab-actions">
+                            <button class="icon-btn"><img src="img/svg/menu2.svg" alt="Список" class="btn-icon"></button>
+                            <button class="icon-btn"><img src="img/svg/checkbox.svg" alt="Редактировать" class="btn-icon"></button>
+                            <button class="icon-btn"><img src="img/svg/widen.svg" alt="Добавить" class="btn-icon"></button>
+                        </div>
+                    </div>
+
+                    <!-- Биография -->
+                    <div class="tab-text">
+                        <p>История Клеша началась с пранка палаток <a href="#">Арлабуса</a>. После этого они решили осмотреть территорию спавна, в ходе чего Клеш показал постройки других игроков. Вскоре он приобрел много товаров в магазинах, созданных другими участниками. Первым делом Клеш построил ферму шерсти, которая была ему необходима для его проектов. Уже тогда Клеш выбрал иной путь развития своих идей.</p>
+
+                        <p>Он сосредоточился не на простом выживании, а на создании масштабных событий для сервера. Вскоре Клеш и  <a href="#">Радар</a> сначала выиграли Летние академические игры, а затем попали под суд за скупку большого количества товаров. Хотя эти товары предназначались для нового города, игроки вынесли обвинительный приговор, что сильно разозлило Клеша и Радара. Это подтолкнуло их к радикальным действиям.</p>
+
+                        <p>Первая попытка закрыть Энд не удалась: механизм Крайних переставал функционировать после перезапуска сервера. Клеш решил действовать по плану и уничтожил две трети порталов, пока остальные Крайние завершали задачу. Чтобы отвлечь внимание, был организован аукцион контейнеров, который предшествовал уничтожению главного портала. После этого сразу возник вопрос о суде над Крайними.</p>
+
+                        <p>После неудачного суда Крайние продолжали поддерживать закрытость Энда, но уже из тени. Когда <a href="#">Барси</a> и <a href="#">Санчез</a> приблизились к порталу, ведущему в Энд, один из немногих оставшихся был разрушен. За преступление Крайних осудили и отправили в тюрьму. Клеш, к сожалению, пропустил это событие и вернулся к освобождённым напарникам.</p>
+
+                        <p>Клеш решил возобновить экономическое давление и начал строить ферму рейдов. Когда постройка была завершена, оказалось, что она не слишком успешна. Поэтому в будущем было решено создать более мощную версию. Для крупных закупок был построен вместительный трейдхолл.</p>
+
+                        <p>Клеш случайно поучаствовал в разрушении магазина магазов после победы над противником. В процессе он также убил <a href="#">Альцеста</a>. Чтобы сохранить ресурсы, Клеш основал базу на грибном острове. Там он возвел огромный замок.</p>
+
+                        <p>Конина хотел получить голову Альцеста, недавно убитого Клешем. Чтобы передать её, красиво оба участника записали сцену, где <a href="#">Конина</a> обманным путём достаёт голову Альцеста. В будущем Клеш поджёг небольшое дерево, принадлежащее Конине, в качестве наказания.</p>
+
+                        <p>Клешу потребовались товары из торгового центра <a href="#">Хайди</a>. После покупки он вернулся на ферму дерева, чтобы добыть ресурсы. Ему также нужна была листва, поэтому он договорился с Лабусом. По итогам разговора Лабус согласился добыть листву в обмен на 110 незеритовых обломков. Оплатив долг, Клеш начал искать место для строительства большого дерева. В итоге у него получилось возвести второе по размеру дерево на сервере.</p>
+
+                        <p>После завершения проекта на академию вернулись Альцест и <a href="#">Жираф</a>. С ними пришли Клеш и Радар, которые недавно разрушили магазин магазов, споенные алкоголем. Радар и Клеш были недовольны случившимся и подали в суд. Это стало началом одного из самых абсурдных событий сезона.</p>
+
+                        <p>Сначала обвиняемые пытались отшутиться и отрицать свою причастность. Но вскоре участники МШ заметили, что под зданием суда заложен динамит. Как и ожидалось, суд был подорван.</p>
+
+                        <p>После первой попытки побега заключённых вернули и продолжили суд. В ходе повторного заседания были предоставлены видеозаписи, подтверждающие преступление. После вынесения приговора суд снова был взорван. На этот раз Жираф погиб, а Клеш помог Альцесту сбежать и осмотреть Майншилд академию.</p>
+
+                        <p>Спустя время был наказан и <a href="#">Кирикс</a> — организатор подрывов.</p>
+
+                        <p>Вскоре дерево Санчеза выросло больше, чем у Клеша. Это вызвало конфликт, в котором они сильно пострадали друг от друга. После этого Клеш предложил организовать битву между тысячей собак. В итоге которой Клеш и Радар погибли под натиском псов. Затем Клеш инициировал создание совета, в который вошли он сам и еще три других активных участника.</p>
+
+                        <p>Клеш решил построить цирк, одно из самых значимых зданий сезона. Здесь должно было завершиться всё. Цирк должен был быть лёгким в переносе и удобным для проведения мероприятий. Собрав необходимые ресурсы, в том числе из сундуков игроков, Клеш приступил к строительству.</p>
+
+                        <p>После завершения своих проектов Клеш решил заняться чем-то необычным и разгадать тайну самого мистического предмета — яйца дракона, потерянного после первого открытия Энда. Сначала участники хотели перехитрить <a href="#">Неадаптора</a>, для чего им нужно было найти яйцо дракона.</p>
+
+                        <p>Они начали искать подозрительные места под землёй в скачанном мире академии. Ничего не найдя, Клеш стал обыскивать базы игроков, но и там безуспешно. По счастливой случайности выяснилось, что яйцо было у Арлабуса. Узнав это, Клеш решил перехитрить участника, притворившись, что нашёл яйцо дракона. Он хотел, чтобы Арлабус, обеспокоенный этим, пошёл проверять место с настоящим яйцом.</p>
+
+                        <p>После того как Арлабус сделал скриншот, подтвердив, что его яйцо дракона на месте, местоположение предмета было вычислено. Придя на базу Пилигрима, Клеш обнаружил яйцо в шляпе статуи.</p>
+
+                        <p>Наконец, получив искомое, Клеш попытался обмануть Неадаптора, но его план провалился. Другая задумка с яйцом также не удалась: Санчез и <a href="#">Ближние</a> сломали последний портал в Энд, предварительно забравшись в него и устроив нашествие эндерменов.</p>
+
+                        <p>После Клеша произошли и другие события, а затем, когда первый сезон подошёл к концу, сразу начался и второй сезон Академии.</p>
+                    </div>
+                </div>
+
+                <!-- Раздел "Граф отношений" -->
+                <div class="relations-section" id="graph-section">
+                    <h2 class="relations-main-title">Граф отношений</h2>
+                    
+                    <!-- Подзаголовок с сезоном -->
+                    <h3 class="relations-season-title">MineShield III</h3>
+
+                    <!-- Панель переключения периодов -->
+                    <div class="graph-tabs">
+                        <button class="graph-tab active" data-graph="yakudza">Якудза</button>
+                        <button class="graph-tab" data-graph="yamakasi">Ямакаси</button>
+                        <button class="graph-tab" data-graph="limbo">Лимбо</button>
+                    </div>
+
+                    <!-- Контейнер для графа -->
+                    <div id="network-graph" class="graph-container"></div>
+                    
+                    <!-- Панель с описанием -->
+                    <div id="node-description" class="node-description">
+                        <h4 id="desc-name">Нажмите на персонажа</h4>
+                        <p id="desc-text">Выберите любого персонажа на графе, чтобы узнать о его отношениях с Клешем.</p>
+                    </div>
+
+                    <!-- Предупреждение об разработке остальных графов -->
+                    <div class="other-seasons-block">
+                        <h4>Другие сезоны</h4>
+                        <p>Графы отношений за <strong>MineShield IV</strong> и <strong>MineShield Academy</strong> находятся в разработке.</p>
+                    </div>
+                </div>
+
+                <!-- Блок с интересными фактами -->
+                <div class="facts-section" id="facts-section">
+                    <h3 class="facts-title">Интересные факты</h3>
+                    
+                    <div class="facts-carousel">
+                        <!-- Карточка 1 -->
+                        <div class="fact-card">
+                            <div class="fact-inner">
+                                <div class="fact-front">
+                                    <p>KlashRaick часто прибегает к различного рода ловушкам при каких-либо действиях.</p>
+                                </div>
+                                <div class="fact-back">
+                                    <p>Во время дня рождения Venazar'a была сооружена ловушка с визером и алмазным блоком.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Карточка 2 -->
+                        <div class="fact-card">
+                            <div class="fact-inner">
+                                <div class="fact-front">
+                                    <p>KlashRaick по сей день остаётся в хороших отношениях со всеми участниками сервера.</p>
+                                </div>
+                                <div class="fact-back">
+                                    <p>Даже несмотря на некоторые откровенно неудавшиеся или плохие розыгрыши/ситуации.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Карточка 3 -->
+                        <div class="fact-card">
+                            <div class="fact-inner">
+                                <div class="fact-front">
+                                    <p>Имеет альтер-эго, Хаос, успевшее поучаствовать в клановых войнах, создать множество опасных ловушек, а также запереть Арлабуса в небе Незера на 3 дня.</p>
+                                </div>
+                                <div class="fact-back">
+                                    <p>На грибном острове спрятан его личный замок, куда нет входа другим игрокам. Там он хранит свои сокровища.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Карточка 4 -->
+                        <div class="fact-card">
+                            <div class="fact-inner">
+                                <div class="fact-front">
+                                    <p>Вместе с Аресусом и командой ShieldLoreMoment ведёт канал с пересказами недельной деятельности участников.</p>
+                                </div>
+                                <div class="fact-back">
+                                    <p>Клеш обожает строить масштабные торговые центры, но сам редко что-то покупает, предпочитая обменивать ресурсы.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Карточка 5 -->
+                        <div class="fact-card">
+                            <div class="fact-inner">
+                                <div class="fact-front">
+                                    <p>KlashRaick является организатором продажи мерча участников сервера.</p>
+                                </div>
+                                <div class="fact-back">
+                                    <p>Он никогда не забывает обид. Если сжечь его вещь, он сожжет твой дом. Это его жизненное кредо.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Раздел "комьюнити" -->
+                <div class="community-section" id="community-section">
+                    <h3 class="community-title">Комьюнити</h3>
+                    
+                    <p class="community-intro">Клеш всегда открыт к своим фанатам и ценит творчество сообщества. Здесь отобраны одни из многих артов, созданные талантливыми художниками, с целью признательности за их творчерство.</p>
+
+                    <!-- Карусель с артами -->
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <!-- Слайд 1 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k1.jpg" alt="Арт 1">
+                                <div class="slide-caption">Художник: @mowuue</div>
+                            </div>
+                            <!-- Слайд 2 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k2.jpg" alt="Арт 2">
+                                <div class="slide-caption">Художник: @amateru_5</div>
+                            </div>
+                            <!-- Слайд 3 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k3.jpg" alt="Арт 3">
+                                <div class="slide-caption">Художник: @Eirenven</div>
+                            </div>
+                            <!-- Слайд 4 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k4.jpg" alt="Арт 4">
+                                <div class="slide-caption">Художник: @Prosto_Pata</div>
+                            </div>
+                            <!-- Слайд 5 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k5.jpg" alt="Арт 5">
+                                <div class="slide-caption">Художник: @liclinivica</div>
+                            </div>
+                            <!-- Слайд 6 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k6.jpg" alt="Арт 6">
+                                <div class="slide-caption">Художник: @cubehead1</div>
+                            </div>
+                            <!-- Слайд 7 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k7.jpg" alt="Арт 7">
+                                <div class="slide-caption">Художник: @VILL_berry</div>
+                            </div>
+                            <!-- Слайд 8 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k8.jpg" alt="Арт 8">
+                                <div class="slide-caption">Художник: @VILL_berry</div>
+                            </div>
+                            <!-- Слайд 9 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k9.jpg" alt="Арт 9">
+                                <div class="slide-caption">Художник: @messier64kk</div>
+                            </div>
+                            <!-- Слайд 10 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k10.jpg" alt="Арт 10">
+                                <div class="slide-caption">Художник: @margomemi</div>
+                            </div>
+                            <!-- Слайд 11 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k11.jpg" alt="Арт 11">
+                                <div class="slide-caption">Художник: @pretzalien</div>
+                            </div>
+                            <!-- Слайд 12 -->
+                            <div class="swiper-slide">
+                                <img src="img/png/k12.jpg" alt="Арт 12">
+                                <div class="slide-caption">Художник: @Barsbek</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Кнопки навигации -->
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                        <!-- Точки-пагинация -->
+                        <div class="swiper-pagination"></div>
+                    </div>
+
+                    <!-- Текст и ссылки -->
+                    <div class="community-links">
+                        <p>Клеш занимается созданием эксклюзивного мерча для фанатов. Поддержать его и посмотреть новинки можно на официальных площадках:</p>
+                        <div class="social-buttons">
+                            <a href="#" class="btn-merch">Сайт с мерчем</a>
+                            <a href="#" class="btn-telegram">Telegram-канал</a>
+                            <a href="#" class="btn-discord">Discord-сервер</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- Скрипт для загрузки шапки и подвала -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch('components.html')
+                .then(response => response.text())
+                .then(data => {
+                    const tempDiv = document.createElement('div');
+                    tempDiv.innerHTML = data;
+
+                    const header = tempDiv.querySelector('.main-header');
+                    const sidebar = tempDiv.querySelector('.sidebar');
+                    const footer = tempDiv.querySelector('.main-footer');
+
+                    const headerPlaceholder = document.getElementById('header-placeholder');
+                    if (header && sidebar) {
+                        headerPlaceholder.appendChild(header);
+                        headerPlaceholder.appendChild(sidebar);
+                    }
+
+                    const footerPlaceholder = document.getElementById('footer-placeholder');
+                    if (footer) {
+                        footerPlaceholder.appendChild(footer);
+                    }
+                })
+                .catch(error => console.error('Ошибка загрузки компонентов:', error));
+        });
+    </script>
+
+    <!-- Скрипт для графов Vis.js -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+
+            // Описание персонажей для графа
+            const descriptions = {
+                // --- Якудза ---
+                "niki": "<strong>Отношение: Позитивно.</strong><br>Девушка с бойким и ярким характером. Демонесса, с очень горячей кровью и поступками. Добрая, щедрая девушка, способная держать ситуацию под своим контролем. Ей можно доверять. Клешу она как сестра.",
+                "haidi": "<strong>Отношение: Позитивно.</strong><br>Олицетворение фразы «Сила есть, ума не надо». Очень добрый молодой человек, готовый до последнего отстаивать честь своих близких и «Якудз». Клешу является лучшим другом еще с Майншилд Академии.",
+                "klaid": "<strong>Отношение: Позитивно. Взаимное уважение.</strong><br>Туманная сущность мужского пола. Неофициально носит титул Лидера Якудз, что отрицает и просит называть себя вдохновителем организации. Воплощение рыцарской чести и преданности делу. Для Клеша почти что фигура отца.",
+                "arlabus": "<strong>Отношение: Позитивно.</strong><br>Парень с утонченным вкусом стиля и благородности. Отвечал за постройку и эстетику инфраструктуры Якудз. Является очень понимающим и добрым человеком. Клешу как брат, с которым можно поделиться чем угодно, и это останется только между ними.",
+                "diamkey": "<strong>Отношение: Невзаимная неприязнь. Бывший участник.</strong><br>Раньше был добросовестным участником организации, но расходящиеся принципы с другими участниками стали причиной раскола. Ушел с желанием мести, забрав с собой катану, которую по праву должен был вернуть Якудзам. Раньше отношения были нейтральны.",
+                "zak": "<strong>Отношение: Отрицание, нейтрально. Бывший участник.</strong><br>Заквиэль — мужчина с гениальным складом ума, отвечал за всю инженерию Якудз. Ушел вслед за Диамкеем без скандалов, честно признавшись, что больше не может следовать принципам Якудз, и послушно сдал катану. Для Клеша был как наставник. Его уход Клешу дался очень тяжело.",
+                "venazar": "<strong>Отношение: Близкая дружба. Будущий участник Якудз.</strong><br>Добрый и незлопамятный человек, чья искренность не знает границ, но не менее хитрый. Клеш захочет пригласить Веназара в Якудзы, но попросит его втереться в доверие к Заку и Диамкею для сбора информации. Очень близки с Клешем еще с Академии.",
+                
+                // --- Ямакаси ---
+                "klaid_yamakasi": "<strong>Отношение: Позитивные.</strong><br>Клайд вместе с Клешем решил создать новую организацию «пранкеров и шутников сервера», чтобы развеяться и веселиться.",
+                "bls": "<strong>Отношение: Хорошие.</strong><br>Характер БЛС полон юмора и шуток, сам по себе очень хороший и милый человек, с неотразимой внутренней харизмой. Клеш обожает с ним проводить пранки над другими игроками.",
+                "molvin": "<strong>Отношение: Хорошие.</strong><br>Славный малый. Добрый, честный, заботливый, но очень любит пошутить, потому и присоединился к ним. С Клешем больше по анекдотам.",
+                
+                // --- Лимбо ---
+                "klash_limbo": "Клеш, играясь со временем и пространством, впустил в свой разум нечто страшное, о чем он и не подозревает. А частые отключки и желание спать после исследований лимбо не вызывают у него должных вопросов...",
+                "chaos": "Сущность из лимбо. О нем практически ничего неизвестно. Единственное, что не вызывает сомнений — он хочет отобрать контроль над телом Клеша и навсегда заменить его. Мотивация неизвестна. Несет только разруху и хаос, делает что-либо только с личной выгодой."
+            };
+
+            // 1. Граф Якудз
+            var nodesYakudza = new vis.DataSet([
+                { id: 1, label: 'Клеш', shape: 'circularImage', image: 'img/png/Klash1.jpg', size: 45, font: { size: 18, color: '#d92b4b', bold: true } },
+                { id: 2, label: 'Веназар', shape: 'circularImage', image: 'img/png/Venazarr2.jpg', size: 35 },
+                { id: 3, label: 'Хайди', shape: 'circularImage', image: 'img/png/Haydi.jpg', size: 35 },
+                { id: 4, label: 'Ники', shape: 'circularImage', image: 'img/png/Nikii.jpg', size: 35 },
+                { id: 5, label: 'Арлабус', shape: 'circularImage', image: 'img/png/Arlabus.jpg', size: 35 },
+                { id: 6, label: 'Клайд', shape: 'circularImage', image: 'img/png/Klaydi.jpg', size: 35 },
+                { id: 7, label: 'Зак', shape: 'circularImage', image: 'img/png/Zakvieel.jpg', size: 35, color: { border: '#e74c3c' } },
+                { id: 8, label: 'Диамкей', shape: 'circularImage', image: 'img/png/Diamkey.jpg', size: 35, color: { border: '#e74c3c' } }
+            ]);
+
+            var edgesYakudza = new vis.DataSet([
+                // Связи от Клеша
+                { from: 1, to: 5, label: 'Позитивно', arrows: 'to', color: { color: '#00b894' } }, // Арлабус
+                { from: 1, to: 6, label: 'Взаимное уважение', arrows: 'to, from', color: { color: '#f39c12' } }, // Клайд
+                { from: 1, to: 7, label: 'Отрицание', arrows: 'to', color: { color: '#e74c3c' }, dashes: true }, // Зак
+                { from: 1, to: 8, label: 'Невзаимная неприязнь', arrows: 'to', color: { color: '#e74c3c' } }, // Диамкей
+                { from: 1, to: 4, label: 'Позитивно', arrows: 'to', color: { color: '#00b894' } }, // Ники
+                { from: 1, to: 3, label: 'Как братья', arrows: 'to, from', color: { color: '#9b59b6' }, dashes: true },// Хайди
+                { from: 1, to: 2, label: 'Близкие друзья', arrows: 'to, from', color: { color: '#9b59b6' }, dashes: true },// Веназар
+
+                // Доп. связь (Ники и Хайди)
+                { from: 3, to: 4, label: 'Взаимная любовь', arrows: 'to, from', color: { color: '#fd79a8' }, width: 3 },
+                
+                //  Доп. связь (Зак и Диамкей)
+                { from: 7, to: 8, label: 'Будущий альянс', arrows: 'to, from', color: { color: '#bdc3c7' }, dashes: true },
+                //  Доп. связь (Хайди и Веназар)
+                { from: 3, to: 2, label: 'Хорошие друзья', arrows: 'to, from', color: { color: '#9b59b6' }, dashes: true }
+            ]);
+
+            // 2. Граф Ямакаси
+            var nodesYamakasi = new vis.DataSet([
+                { id: 1, label: 'Клеш', shape: 'circularImage', image: 'img/png/Klesh2.jpg', size: 45, font: { size: 18, color: '#d92b4b', bold: true } },
+                { id: 6, label: 'Клайд', shape: 'circularImage', image: 'img/png/klaydi2.jpg', size: 35 },
+                { id: 9, label: 'БЛС', shape: 'circularImage', image: 'img/png/BLS.jpg', size: 35 },
+                { id: 10, label: 'Молвин', shape: 'circularImage', image: 'img/png/Molvin.jpg', size: 35 }
+            ]);
+
+            var edgesYamakasi = new vis.DataSet([
+                { from: 1, to: 6, label: 'Позитивные', arrows: 'to', color: { color: '#00b894' } },
+                { from: 1, to: 9, label: 'Хорошие', arrows: 'to', color: { color: '#00b894' } },
+                { from: 1, to: 10, label: 'Хорошие', arrows: 'to', color: { color: '#00b894' } }
+            ]);
+
+            // 3. Граф Лимбо
+            var nodesLimbo = new vis.DataSet([
+                { id: 1, label: 'Клеш', shape: 'circularImage', image: 'img/png/Klesh3.jpg', size: 45, font: { size: 18, color: '#d92b4b', bold: true } },
+                { id: 11, label: 'Хаос', shape: 'circularImage', image: 'img/png/Chaos.jpg', size: 45, color: { border: '#8e44ad', background: '#2c3e50' } }
+            ]);
+
+            var edgesLimbo = new vis.DataSet([
+                { from: 1, to: 11, label: 'Неизвестно', arrows: 'to', color: { color: '#bdc3c7' }, dashes: true },
+                { from: 11, to: 1, label: 'Нейтрально-негативно', arrows: 'to', color: { color: '#e74c3c' } }
+            ]);
+
+            // Внешнее отображение графов
+            var container = document.getElementById('network-graph');
+            var options = {
+                nodes: { borderWidth: 3, font: { face: 'Alegreya', size: 14, color: '#333' } },
+                edges: { width: 2, font: { face: 'Alegreya', size: 12, align: 'middle', background: '#f9f9f9' }, smooth: { type: 'continuous' } },
+                physics: { barnesHut: { gravitationalConstant: -2000, springConstant: 0.04, springLength: 180 } },
+                interaction: { hover: true }
+            };
+
+            // Создание графа (Инициализация)
+            var network = new vis.Network(container, { nodes: nodesYakudza, edges: edgesYakudza }, options);
+            let currentPeriod = 'yakudza';
+
+            // Переключение аватарок (Табы)
+            const tabs = document.querySelectorAll('.graph-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    currentPeriod = this.getAttribute('data-graph');
+
+                    if (currentPeriod === 'yakudza') {
+                        network.setData({ nodes: nodesYakudza, edges: edgesYakudza });
+                    } else if (currentPeriod === 'yamakasi') {
+                        network.setData({ nodes: nodesYamakasi, edges: edgesYamakasi });
+                    } else if (currentPeriod === 'limbo') {
+                        network.setData({ nodes: nodesLimbo, edges: edgesLimbo });
+                    }
+
+                    document.getElementById('desc-name').innerText = "Нажмите на персонажа";
+                    document.getElementById('desc-text').innerText = "Выберите любого персонажа на графе, чтобы узнать о его отношениях с Клешем.";
+                });
+            });
+
+            // Смена данных графа. Библиотека мгновенно перерисовывает граф, подставляя новые данные. 
+            // Если мы нажали «Ямакаси», она берет массивы nodesYamakasi и edgesYamakasi и показывает их.
+            network.on("click", function (params) {
+                if (params.nodes.length > 0) {
+                    var nodeId = params.nodes[0];
+                    var descText = "";
+                    var descTitle = "";
+
+                    if (currentPeriod === 'yakudza') {
+                        if (nodeId === 1) { descTitle = "Клеш"; descText = "Центральная фигура графа."; }
+                        if (nodeId === 2) { descTitle = "Веназар"; descText = descriptions["venazar"]; }
+                        if (nodeId === 3) { descTitle = "Хайди"; descText = descriptions["haidi"]; }
+                        if (nodeId === 4) { descTitle = "Ники"; descText = descriptions["niki"]; }
+                        if (nodeId === 5) { descTitle = "Арлабус"; descText = descriptions["arlabus"]; }
+                        if (nodeId === 6) { descTitle = "Клайд"; descText = descriptions["klaid"]; }
+                        if (nodeId === 7) { descTitle = "Зак"; descText = descriptions["zak"]; }
+                        if (nodeId === 8) { descTitle = "Диамкей"; descText = descriptions["diamkey"]; }
+                    } else if (currentPeriod === 'yamakasi') {
+                        if (nodeId === 1) { descTitle = "Клеш"; descText = "Основатель Ямакаси."; }
+                        if (nodeId === 6) { descTitle = "Клайд"; descText = descriptions["klaid_yamakasi"]; }
+                        if (nodeId === 9) { descTitle = "БЛС"; descText = descriptions["bls"]; }
+                        if (nodeId === 10) { descTitle = "Молвин"; descText = descriptions["molvin"]; }
+                    } else if (currentPeriod === 'limbo') {
+                        if (nodeId === 1) { descTitle = "Клеш"; descText = descriptions["klash_limbo"]; }
+                        if (nodeId === 11) { descTitle = "Хаос"; descText = descriptions["chaos"]; }
+                    }
+
+                    // Сброс описания, при смене вкладки
+                    document.getElementById('desc-name').innerText = descTitle;
+                    document.getElementById('desc-text').innerHTML = descText;
+                }
+            });
+        });
+        </script>
+        
+        <script>
+        window.addEventListener("load", function() {
+            // Проверка, загрузки библиотеки Swiper
+            if (typeof Swiper !== 'undefined') {
+                
+                // 1. Карусель для раздела "Комьюнити"
+                var swiperCommunity = new Swiper(".mySwiper", {
+                    slidesPerView: 3,
+                    spaceBetween: 20,
+                    loop: true,
+                    autoplay: { 
+                        delay: 3000, 
+                        disableOnInteraction: false 
+                    },
+                    pagination: { 
+                        el: ".mySwiper .swiper-pagination", 
+                        clickable: true 
+                    },
+                    navigation: { 
+                        nextEl: ".mySwiper .swiper-button-next", 
+                        prevEl: ".mySwiper .swiper-button-prev" 
+                    },
+                    breakpoints: {
+                        320: { slidesPerView: 1, spaceBetween: 10 },
+                        768: { slidesPerView: 2, spaceBetween: 20 },
+                        1024: { slidesPerView: 3, spaceBetween: 20 }
+                    }
+                });
+
+                // 2. Карусель для карточки персонажа
+                var swiperChar = new Swiper(".char-swiper", {
+                    slidesPerView: 1,
+                    spaceBetween: 0,
+                    loop: true,
+                    autoplay: false, // Отключаем автопрокрутку, чтобы не мешала читать
+                    pagination: { 
+                        el: ".char-swiper .swiper-pagination", 
+                        clickable: true 
+                    },
+                    navigation: { 
+                        nextEl: ".char-swiper .swiper-button-next", 
+                        prevEl: ".char-swiper .swiper-button-prev" 
+                    }
+                });
+
+            } else {
+                console.error("Библиотека Swiper не загружена!");
+            }
+        });
+    </script>
+
+        <!-- Навигация по вкладкам -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Находим все кнопки-вкладки
+            const tabButtons = document.querySelectorAll('.char-tabs button');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // 1. Убираем класс "active" у всех кнопок
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // 2. Добавляем класс "active" текущей нажатой кнопке
+                    this.classList.add('active');
+
+                    // 3. Получаем ID раздела, к которому нужно скроллить
+                    const targetId = this.getAttribute('data-target');
+                    const targetSection = document.getElementById(targetId);
+
+                    // 4. Если такой раздел существует, делаем плавный скролл
+                    if (targetSection) {
+                        // Вычисляем позицию элемента и вычитаем высоту шапки, 
+                        // чтобы заголовок не прятался под фиксированным меню
+                        const offsetPosition = targetSection.offsetTop - 80;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

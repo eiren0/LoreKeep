@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoreKeep - Главная</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main class="content-wrapper">
+        
+        <!-- Главный баннер -->
+        <section class="hero-banner">
+            <div class="hero-center">
+                <img src="img/svg/big_logo_(white).svg" alt="LoreKeep" class="hero-logo">
+                <p class="hero-subtitle">ТО, ЧТО СОЗДАНО ОДНАЖДЫ, ТО ОСТАНЕТСЯ ВО ВЕК!</p>
+            </div>
+        </section>
+
+        <!-- большой поиск -->
+        <div class="big-search-bar">
+            <img src="img/svg/Lupa.svg" alt="Иконка поиска" class="search-icon">
+            <input type="text" placeholder="Поиск...">
+        </div>
+
+        <!-- 4 карточки персонажей -->
+        <section class="characters-grid">
+            <article class="character-card">
+                 <a href="character.html">
+                <img src="img/png/KlashRaick.png" alt="Клешрейк" class="card-image">
+                <p class="card-title">— KlashRaick, «Mineshield»</p>
+                </a>
+            </article>
+            <article class="character-card">
+                <img src="img/png/Nico_Di_Andjelo.png" alt="Нико Ди Анджело" class="card-image">
+                <p class="card-title">— Нико Ди Анджело, «Перси Джексон»</p>
+            </article>
+            <article class="character-card">
+                <img src="img/png/Kitness_Everdin.png" alt="Китнесс Эвердин" class="card-image">
+                <p class="card-title">— Коттинес Эверни, «Топовые игры»</p>
+            </article>
+            <article class="character-card">
+                <img src="img/png/Venazar.png" alt="Веназар" class="card-image">
+                <p class="card-title">— Venazar, «Mineshield»</p>
+            </article>
+        </section>
+
+                <!-- Слайдбаннер с новостями -->
+        <section class="hot-news-section">
+                        <div class="news-header">
+                <span class="news-line"></span>
+                <img src="img/svg/hot_news.svg" alt="Иконка новостей" class="news-icon">
+                <h2 class="news-title">Hot news!</h2>
+                <span class="news-line"></span>
+            </div>
+            <!-- Контейнер Swiper -->
+            <div class="swiper newsSwiper">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Слайд 1 -->
+                    <div class="swiper-slide">
+                        <div class="news-banner">
+                            <div class="news-image-placeholder" style="background-image: url('img/png/HOT_NEWS.png');"></div>
+                            <div class="news-footer">
+                                <p>Игры 2026 года, в которые вам следует поиграть перед вручением игровых наград, описаны в одном абзаце, не упустите!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 2 -->
+                    <div class="swiper-slide">
+                        <div class="news-banner">
+                            <div class="news-image-placeholder" style="background-image: url('img/png/HOT_NEWS.png');"></div>
+                            <div class="news-footer">
+                                <p>Новая коллаборация FNAF: «Эксмо» и «Мир Квестов» запускают серию книг по мотивам игры.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 3 -->
+                    <div class="swiper-slide">
+                        <div class="news-banner">
+                            <div class="news-image-placeholder" style="background-image: url('img/png/HOT_NEWS.png');"></div>
+                            <div class="news-footer">
+                                <p>«Хроники Нарнии» возвращаются: вышло новое издание саги в семи томах.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <!-- Стрелочки навигации -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <!-- Точки пагинации -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- Меню категорий -->
+        <section class="categories-menu">
+            <div class="menu-intro">
+                <span class="scroll-icon">📜</span>
+                <p>Подборка лучших вики<br>только для тебя</p>
+            </div>
+            <div class="menu-columns">
+                <div class="menu-column">
+                    <h3>Книги</h3>
+                    <a href="#">Эквилибрис</a>
+                    <a href="#">Перси Джексон</a>
+                    <a href="#">Жестокий принц</a>
+                </div>
+                <div class="menu-column">
+                    <h3>Игры</h3>
+                    <a href="#">Terraria</a>
+                    <a href="#">Minecraft</a>
+                    <a href="#">Genshin impact</a>
+                </div>
+                <div class="menu-column">
+                    <h3>Фильмы</h3>
+                    <a href="#">Марвел</a>
+                    <a href="#">Гарри Поттер</a>
+                    <a href="#">Звездные войны</a>
+                </div>
+                <div class="menu-column">
+                    <h3>Аниме</h3>
+                    <a href="#">Naruto</a>
+                    <a href="#">One Piece</a>
+                    <a href="#">My Hero Academia</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Книги -->
+        <section class="fandom-section">
+            <div class="bookmark-ribbon">Книги</div>
+            <div class="fandom-grid">
+                <article class="fandom-card">
+                    <img src="img/png/Alina_Starkova.png" alt="Алина" class="fandom-image">
+                    <p class="fandom-name">Алина Старкова</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Grishaverse
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Percy_Jekson.png" alt="Перси" class="fandom-image">
+                    <p class="fandom-name">Перси Джексон</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Рик Риордан
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Djude_Duarte.png" alt="Джуд" class="fandom-image">
+                    <p class="fandom-name">Джуд Дуарте</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Жестокий принц
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Maks.png" alt="Максимус" class="fandom-image">
+                    <p class="fandom-name">Максимус Луцем</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Эквилибрис
+                </article>
+            </div>
+            <h3 class="top-news-title">Топ новостей в книжном мире!</h3>
+            <div class="fandom-news-grid">
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/Books_n1.png" alt="Хроники Нарнии" class="news-img">
+                    </div>
+                    <p class="news-card-text">«Хроники Нарнии» возвращаются: вышло новое издание саги в семи томах</p>
+                </article>
+                <article class="news-card">
+                     <div class="news-card-image">
+                        <img src="img/png/Books_n2.png" alt="Новая книга фнаф" class="news-img">
+                    </div>
+                    <p class="news-card-text">FNAF выходит за пределы экрана: «Эксмо» и «Мир Квестов» запускают коллаборацию</p>
+                </article>
+                <article class="news-card">
+                     <div class="news-card-image">
+                        <img src="img/png/Books_n3.png" alt="Обзор новой книги триллер" class="news-img">
+                    </div>
+                    <p class="news-card-text">«Прах Барселоны»: триллер для тех, кому мало Дэна Брауна</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- игры -->
+        <section class="fandom-section">
+            <div class="bookmark-ribbon">Игры</div>
+            <div class="fandom-grid">
+                <article class="fandom-card">
+                    <img src="img/png/Elli.png" alt="Элли" class="fandom-image">
+                    <p class="fandom-name">Элли Уильямс</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    The Last of Us
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Konnor.png" alt="Коннор" class="fandom-image">
+                    <p class="fandom-name">Коннор</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Detroit: Become Human
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Leon.png" alt="Леон" class="fandom-image">
+                    <p class="fandom-name">Леон Скотт Кеннеди</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Resident evil
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Sans.png" alt="Санс" class="fandom-image">
+                    <p class="fandom-name">Санс</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Undertale
+                </article>
+            </div>
+            <h3 class="top-news-title">Топ страниц в игровом мире!</h3>
+            <div class="fandom-news-grid">
+                <article class="news-card">
+                     <div class="news-card-image">
+                        <img src="img/png/game_n1.png" alt="другие игры стартуют вместе с GTA6" class="news-img">
+                    </div>
+                    <p class="news-card-text">«Некоторые видят в этом проблему, а мы — возможность»: инди-студии не боятся выпускать игры рядом с GTA VI</p>
+                </article>
+                <article class="news-card">
+                     <div class="news-card-image">
+                        <img src="img/png/game_n2.png" alt="Уютный симулятор уборки снега" class="news-img">
+                    </div>
+                    <p class="news-card-text">Уютный симулятор уборки снега Winter Whiskers выйдет 9 декабря</p>
+                </article>
+                <article class="news-card">
+                     <div class="news-card-image">
+                        <img src="img/png/game_n3.png" alt="Ремастер Shrek 2 стартовал" class="news-img">
+                    </div>
+                    <p class="news-card-text">Ремастер Shrek 2 стартовал со смешанными отзывами в Steam</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Фильмы -->
+        <section class="fandom-section">
+            <div class="bookmark-ribbon">Фильмы</div>
+            <div class="fandom-grid">
+                <article class="fandom-card">
+                    <img src="img/png/IRON_LUNG.png" alt="Железное легкое" class="fandom-image">
+                    <p class="fandom-name">Железное легкое</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    IRON LUNG
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Project_Hail_Mary.png" alt="Проект: Конец света" class="fandom-image">
+                    <p class="fandom-name">Проект: Конец света</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Project Hail Mary
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/The_Martian.png" alt="Марсианин" class="fandom-image">
+                    <p class="fandom-name">Марсианин</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    The Martian
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Ready_or_Not.png" alt="Я иду искать" class="fandom-image">
+                    <p class="fandom-name">Я иду искать</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Ready or Not
+                </article>
+            </div>
+            <h3 class="top-news-title">Топ новостей в киноиндустрии!</h3>
+            <div class="fandom-news-grid">
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/Film_n1.png" alt="Новый сериал о женской судьбе" class="news-img">
+                    </div>
+                    <p class="news-card-text">«Красота»: сериал Сарика Андреасяна о женской судьбе в годы перестройки</p>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/Film_n2.png" alt="Массовое увольнение Netflix" class="news-img">
+                    </div>
+                    <p class="news-card-text">Netflix увольняет 1000 сотрудников, включая топ-менеджеров: что дальше будет со стримингом</p>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/Film_n3.png" alt="Новый трейлер по вселенной Нарния" class="news-img">
+                    </div>
+                    <p class="news-card-text">Вышел трейлер фэнтези «Нарния: Племянник чародея» Греты Гервиг</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Аниме -->
+        <section class="fandom-section">
+            <div class="bookmark-ribbon">Аниме</div>
+            <div class="fandom-grid">
+                <article class="fandom-card">
+                    <img src="img/png/Naruto.png" alt="Наруто" class="fandom-image">
+                    <p class="fandom-name">Наруто Узумаки</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Naruto
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Satory_Godze.png" alt="Сатору Годзё" class="fandom-image">
+                    <p class="fandom-name">Сатору Годзё</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Магическая битва
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Nana.png" alt="Нана Осаки" class="fandom-image">
+                    <p class="fandom-name">Нана Осаки</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Нана
+                </article>
+                <article class="fandom-card">
+                    <img src="img/png/Doctor_stoyn.png" alt="Сэнку Исигами" class="fandom-image">
+                    <p class="fandom-name">Сэнку Исигами</p>
+                    <img src="img/svg/charecters_icons.svg" alt="Иконка книги" class="source-icon">
+                    Доктор Стоун
+                </article>
+            </div>
+            <h3 class="top-news-title">Топ новинок в аниме!</h3>
+            <div class="fandom-news-grid">
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/anime_n1.png" alt="Провожающая в последний путь Фрирен" class="news-img">
+                    </div>
+                    <p class="news-card-text">Провожающая в последний путь Фрирен</p>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/anime_n2.png" alt="Звездное дитя" class="news-img">
+                    </div>
+                    <p class="news-card-text">Звездное дитя</p>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="img/png/anime_n3.png" alt="Монолог фармацевта" class="news-img">
+                    </div>
+                    <p class="news-card-text">Монолог фармацевта</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Загружаем компоненты
+            fetch('components.html')
+                .then(response => response.text())
+                .then(data => {
+                    // Создаем временный контейнер, чтобы разделить HTML
+                    const tempDiv = document.createElement('div');
+                    tempDiv.innerHTML = data;
+
+                    // Находим в загруженном коде шапку, сайдбар и подвал
+                    const header = tempDiv.querySelector('.main-header');
+                    const sidebar = tempDiv.querySelector('.sidebar');
+                    const footer = tempDiv.querySelector('.main-footer');
+
+                    // Вставляем их в нужные места на странице
+                    const headerPlaceholder = document.getElementById('header-placeholder');
+                    if (header && sidebar) {
+                        headerPlaceholder.appendChild(header);
+                        headerPlaceholder.appendChild(sidebar);
+                    }
+
+                    const footerPlaceholder = document.getElementById('footer-placeholder');
+                    if (footer) {
+                        footerPlaceholder.appendChild(footer);
+                    }
+                })
+                .catch(error => console.error('Ошибка загрузки компонентов:', error));
+        });
+    </script>
+
+     <script>
+        window.addEventListener("load", function() {
+            if (typeof Swiper !== 'undefined') {
+                var swiperNews = new Swiper(".newsSwiper", {
+                    slidesPerView: 1,
+                    spaceBetween: 30,
+                    loop: true,
+                    autoplay: {
+                        delay: 5000,
+                        disableOnInteraction: false,
+                    },
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                    navigation: {
+                        nextEl: ".swiper-button-next",
+                        prevEl: ".swiper-button-prev",
+                    }
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

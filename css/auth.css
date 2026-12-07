@@ -1,0 +1,172 @@
+/* Переопределяем body специально для страницы авторизации */
+body {
+    background-color: #fcfaf5;
+    background-image: 
+        linear-gradient(45deg, rgba(217, 43, 75, 0.05) 25%, transparent 25%, transparent 75%, rgba(217, 43, 75, 0.05) 75%, rgba(217, 43, 75, 0.05)), 
+        linear-gradient(45deg, rgba(217, 43, 75, 0.05) 25%, transparent 25%, transparent 75%, rgba(217, 43, 75, 0.05) 75%, rgba(217, 43, 75, 0.05));
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px; 
+    
+    margin: 0 !important;
+    padding: 0 !important; /* Убираем отступы body */
+    
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-page {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    padding: 3rem 2rem; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Фон с узором */
+    background-color: #fcfaf5;
+    background-image: 
+        linear-gradient(45deg, rgba(217, 43, 75, 0.05) 25%, transparent 25%, transparent 75%, rgba(217, 43, 75, 0.05) 75%, rgba(217, 43, 75, 0.05)), 
+        linear-gradient(45deg, rgba(217, 43, 75, 0.05) 25%, transparent 25%, transparent 75%, rgba(217, 43, 75, 0.05) 75%, rgba(217, 43, 75, 0.05));
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px; 
+}
+
+.auth-container {
+    background-color: #fee5a1;
+    border: 3px solid #d92b4b;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 450px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Табы переключения */
+.auth-tabs {
+    display: flex;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid rgba(217, 43, 75, 0.2);
+}
+
+.auth-tab {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 1rem 0;
+    font-size: 1.2rem;
+    font-family: 'Alegreya', serif;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px; /* Чтобы линия перекрывала границу */
+}
+
+.auth-tab:hover {
+    color: #d92b4b;
+}
+
+.auth-tab.active {
+    color: #d92b4b;
+    border-bottom-color: #d92b4b; /* Активная вкладка становится красной */
+}
+
+/* Формы */
+.auth-form-container h2 {
+    color: #d92b4b;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Поля ввода */
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+.input-group label {
+    display: block;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Alegreya', serif;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    outline: none;
+    background-color: white;
+}
+
+.input-group input:focus {
+    border-color: #d92b4b;
+    box-shadow: 0 0 5px rgba(217, 43, 75, 0.2);
+}
+
+/* Кнопка отправки */
+.btn-submit {
+    width: 100%;
+    padding: 1rem;
+    background-color: #d92b4b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Alegreya', serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+}
+
+.btn-submit:hover {
+    background-color: #b0213b; /* Темнее при наведении */
+    transform: translateY(-2px); /* Легкий подскок */
+}
+
+/* Дополнительные элементы (Запомнить меня, Забыли пароль) */
+.auth-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #3f3f3f;
+    cursor: pointer;
+}
+
+.remember-me input {
+    cursor: pointer;
+    accent-color: #d92b4b;
+}
+
+.forgot-password {
+    color: #d92b4b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
