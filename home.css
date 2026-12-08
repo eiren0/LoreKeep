@@ -1,0 +1,446 @@
+/* Основной контент (главная) */
+.content-wrapper { 
+    width: 100%; 
+    padding: 30px 50px; 
+    flex-grow: 1; 
+    padding-left: calc(50px + 70px);
+}
+
+/* Баннер */
+.hero-banner {
+    background-color: #d92b4b;
+    border-radius: 10px; 
+    padding: 40px 30px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    color: #ffffff; 
+    margin-bottom: 25px;
+}
+
+.hero-center { 
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-logo { 
+    height: 120px; 
+    width: auto; 
+    margin-bottom: 10px; 
+}
+
+.hero-subtitle { 
+    font-size: 16px; 
+    margin-top: 5px; 
+    letter-spacing: 1px; 
+}
+
+.hero-side-text { 
+    font-size: 14px; 
+    opacity: 0.8; 
+}
+
+/* Поиск по центру */
+.big-search-bar {
+    background-color: #fee5a1;
+    border: 2px solid #d92b4b;
+    border-radius: 30px; 
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    box-shadow: 4px 4px 0 0 #d92b4b;
+    transition: all 0.2s;
+}
+
+.big-search-bar:focus-within { 
+    box-shadow: 2px 2px 0 0 #d92b4b; 
+    transform: translate(2px, 2px); 
+}
+
+.big-search-bar input { 
+    background: transparent; 
+    border: none;
+    width: 100%; 
+    font-size: 18px; 
+    outline: none; 
+    margin-left: 10px; 
+    color: #d92b4b; 
+}
+
+.big-search-bar input::placeholder { 
+    color: rgba(217, 43, 75, 0.6); 
+}
+
+/* Сетка карточек */
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px; 
+    margin-bottom: 50px;
+}
+
+.character-card { 
+    text-align: center; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.card-image, .card-image-placeholder {
+    width: 100%; 
+    aspect-ratio: 3 / 4; 
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    background-color: #e0e0e0; 
+    color: #888; 
+    font-size: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.character-card:hover .card-image, .character-card:hover .card-image-placeholder {
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+.card-title { 
+    font-size: 16px; 
+    color: #333333; 
+}
+
+/* Hot News */
+.newsSwiper {
+    width: 100%;
+    max-width: 1000px; 
+    margin: 0 auto 40px auto;
+    border-radius: 15px;
+    overflow: hidden; /* Скрываем всё, что вылезает за края */
+    position: relative; /* Нужно для позиционирования стрелок */
+}
+
+/* Обертка слайда */
+.newsSwiper .swiper-wrapper {
+    display: flex;
+    align-items: stretch; /* Растягиваем слайды по высоте */
+}
+
+/* Сама карточка новости */
+.news-banner {
+    background-color: #fee5a1;
+    border: 3px solid #d92b4b;
+    border-radius: 15px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Картинка внутри новости*/
+.news-image-placeholder {
+    width: 100%;
+    height: 400px; /* Оставляем высоту картинки */
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #4a2020;
+}
+
+/* Текст под картинкой */
+.news-footer {
+    text-align: center;
+    padding: 15px 10px 5px;
+    font-size: 1.2rem;
+    color: #333333;
+}
+
+/* Стрелочки*/
+.newsSwiper .swiper-button-next, 
+.newsSwiper .swiper-button-prev {
+    color: #d92b4b !important;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    width: 45px !important;
+    height: 45px !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    top: 50% !important; /* Центрируем по вертикали картинки */
+    transform: translateY(-50%);
+}
+
+.newsSwiper .swiper-button-next:after, 
+.newsSwiper .swiper-button-prev:after {
+    font-size: 20px !important;
+    font-weight: bold;
+}
+
+/* Точки пагинации (опускаем вниз карточки) */
+.newsSwiper .swiper-pagination {
+    position: absolute;
+    bottom: 80px !important;
+}
+
+.newsSwiper .swiper-pagination-bullet-active {
+    background-color: #d92b4b !important;
+}
+
+/* HOT NEWS (Заголовок)*/
+.news-header { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px; 
+    width: 100%;
+}
+
+/* Темные линии-разделители */
+.news-line { 
+    flex-grow: 1; /* Линии растягиваются на всё свободное пространство */
+    height: 6px; 
+    background-color: #444; 
+    border-radius: 3px; 
+    max-width: 400px;
+}
+
+/* Иконка новости */
+.news-icon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* Текст заголовка */
+.news-title { 
+    font-size: 32px; 
+    color: #d92b4b; 
+    white-space: nowrap; /* Запрещаем перенос текста на новую строку */
+    margin: 0;
+}
+
+/* Меню категорий */
+.categories-menu {
+    background-color: #363636; 
+    color: #ffffff;
+    display: flex; 
+    padding: 20px 40px;
+    margin-bottom: 0;
+     border-radius: 5px 5px 0 0;
+}
+
+.menu-intro { 
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+    padding-right: 30px; 
+    margin-right: 30px; 
+    width: 250px; 
+}
+
+.scroll-icon { 
+    font-size: 40px; 
+}
+
+.menu-intro p { 
+    font-size: 16px; 
+    font-style: italic; 
+    color: #fee5a1; 
+}
+
+.menu-columns { 
+    display: flex; 
+    flex-grow: 1; 
+    justify-content: space-around; 
+}
+
+.menu-column { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+    border-left: 2px solid #fee5a1; 
+    padding-left: 30px; 
+}
+
+.menu-column h3 { 
+    color: #fee5a1; 
+    font-size: 20px; 
+}
+
+.menu-column a { 
+    color: #ffffff; 
+    transition: color 0.2s; 
+}
+
+.menu-column a:hover { 
+    color: #fee5a1; 
+}
+
+/* Секции фандомов */
+.fandom-section { 
+    position: relative; 
+    margin-bottom: 60px; 
+    border-top: 14px solid #d92b4b; 
+}
+
+.bookmark-ribbon {
+    position: absolute; 
+    top: -4px; 
+    left: 40px; 
+    background: #d92b4b;
+    color: #ffffff; 
+    font-size: 24px; 
+    font-weight: bold;
+    padding: 30px 40px 50px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+
+.fandom-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px; padding-left: 180px; 
+    padding-top: 40px; 
+    margin-bottom: 40px;
+}
+
+.fandom-card { 
+    text-align: center; 
+    transition: transform 0.3s ease; /* Плавная анимация для всей карточки */
+    cursor: pointer; /* Курсор в виде руки при наведении */
+}
+
+.fandom-image, .fandom-image-placeholder {
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    border-radius: 10px; 
+    margin-bottom: 10px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    background: #e0e0e0; 
+    color: #888;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Эффект при наведении на карточку */
+.fandom-card:hover {
+    transform: translateY(-8px); /* Приподнимаем карточку вверх */
+}
+
+/* Тень появляется у картинки при наведении на карточку */
+.fandom-card:hover .fandom-image {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.fandom-name { 
+    font-weight: bold; 
+    font-size: 18px; 
+}
+
+.fandom-source { 
+    color: #d92b4b; 
+    font-size: 14px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: flex-start; 
+    gap: 8px; 
+    margin-top: 5px; 
+}
+
+.source-icon { 
+    width: 16px; 
+    height: 16px; 
+    object-fit: contain; 
+    margin-right: 5px; 
+    vertical-align: middle; 
+}
+
+.top-news-title { 
+    font-size: 24px; 
+    margin-bottom: 20px; 
+}
+
+.fandom-news-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+/* Карточка новости */
+.news-card { 
+    background: #f0f0f0; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Эффект при наведении на новость */
+.news-card:hover {
+    transform: translateY(-5px); /* Карточка новости приподнимается */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.news-card-image { 
+    width: 100%; 
+    height: 220px; /* Задаем фиксированную высоту для всех картинок */
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    overflow: hidden; /* Скрываем всё, что вылезает за края */
+    border-radius: 15px 15px 0 0; /* Скругляем только верхние углы */
+    background-color: #f0f0f0; /* Фон на случай, если картинка не загрузится */
+}
+
+.news-card-text { 
+    padding: 20px; 
+    text-align: center; 
+    font-weight: bold; 
+    font-size: 16px; 
+    flex-grow: 1; 
+}
+
+.news-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Картинка заполнит весь блок, обрезав лишнее, но не исказится */
+    display: block;
+}
+
+/* адаптивность (Главной) */
+@media (max-width: 1100px) {
+    .characters-grid { grid-template-columns: repeat(2, 1fr); }
+    .categories-menu { flex-direction: column; gap: 20px; border-radius: 5px; margin-bottom: 20px; }
+    .menu-intro { padding-bottom: 20px; width: 100%; }
+    .fandom-section { border-top: 10px solid #d92b4b; }
+    .fandom-grid { grid-template-columns: repeat(2, 1fr); padding-left: 140px; }
+    .fandom-news-grid { grid-template-columns: repeat(2, 1fr); }
+    .news-image-placeholder { height: 350px; }
+}
+
+@media (max-width: 700px) {
+    .content-wrapper { padding: 20px 15px; padding-left: 15px; }
+    .hero-banner { flex-direction: column; gap: 15px; padding: 20px; }
+    .hero-title { font-size: 40px; }
+    .characters-grid { grid-template-columns: 1fr; }
+    .news-line { height: 4px; }
+    .news-title { font-size: 24px; }
+    .news-image-placeholder { height: 250px; }
+    .news-footer { font-size: 16px; }
+    .categories-menu { padding: 15px; }
+    .menu-columns { flex-wrap: wrap; gap: 20px; }
+    .menu-column { width: 45%; border-left: none; padding-left: 0; }
+    .fandom-section { border-top: 4px solid #d92b4b; }
+    .bookmark-ribbon { position: relative; top: 0; left: 0; margin: 20px auto; width: fit-content; clip-path: none; border-radius: 5px; padding: 10px 30px; }
+    .fandom-grid { grid-template-columns: 1fr; padding-left: 0; padding-top: 10px; }
+    .fandom-news-grid { grid-template-columns: 1fr; }
+}

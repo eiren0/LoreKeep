@@ -1,0 +1,227 @@
+/* Настройка глобальных стилей */
+:root {
+    --sidebar-width: 70px;
+    --header-height: 70px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Alegreya', serif;
+    background-color: #f9f9f9; 
+    color: #333333;
+    padding-top: var(--header-height); 
+    padding-left: var(--sidebar-width); 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a { 
+    text-decoration: none; 
+    color: inherit; }
+
+/* Шапка сайта*/
+.main-header {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: var(--header-height);
+    background-color: #363636;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo { 
+    margin-right: 2.5rem; 
+    display: flex; 
+    align-items: center; }
+
+.logo-img { 
+    height: 2.5rem;
+    width: auto; 
+}
+
+.main-nav { 
+    display: flex;
+    gap: 2rem; 
+}
+
+.main-nav a { 
+    color: #ffffff; 
+    font-size: 1rem; 
+    transition: color 0.3s; 
+}
+
+.main-nav a:hover { 
+    color: #fee5a1; 
+}
+
+.header-search-group {
+    margin-left: auto; 
+    display: flex; 
+    align-items: center; 
+    gap: 1rem; 
+}
+
+.header-search input {
+    background-color: #fee5a1;
+    border: none; 
+    border-radius: 1.25rem;
+    padding: 0.5rem 1.25rem; 
+    width: clamp(150px, 20vw, 250px);
+    font-family: 'Alegreya', serif; 
+    outline: none;
+}
+
+.header-icon img { 
+    width: 2rem; 
+    height: auto; 
+    transition: transform 0.2s; 
+}
+
+.header-icon:hover img { 
+    transform: scale(1.1) rotate(5deg); 
+}
+
+/* Бокавая панель*/
+.sidebar {
+    position: fixed;
+    top: var(--header-height); left: 0;
+    width: var(--sidebar-width);
+    height: calc(100vh - var(--header-height));
+    background-color: #2b2a2a;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    padding-top: 2rem; 
+    gap: 2rem;
+    z-index: 900;
+}
+
+.sidebar-icon { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    width: 2.5rem; 
+    height: 2.5rem;
+    transition: transform 0.2s ease;
+}
+
+.sidebar-icon:last-child {
+    margin-top: auto;
+    margin-bottom: 30px;
+}
+
+.sidebar-icon img { 
+    width: 1.75rem; 
+    height: 1.5rem; 
+    object-fit: contain; 
+}
+
+.sidebar-icon:hover { 
+    transform: scale(1.2); 
+}
+
+/* Подвал*/
+.main-footer {
+    background-color: #363636;
+    color: #ffffff;
+    padding: 3rem 3rem 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: calc(3rem + var(--sidebar-width)); 
+}
+
+.footer-container { 
+    max-width: 75rem; 
+    margin: 0 auto 2.5rem; 
+    display: flex; 
+    gap: 2.5rem; 
+    justify-content: space-between; 
+}
+
+.footer-column { 
+    flex: 1; 
+    min-width: 150px; 
+}
+
+.footer-logo {
+    height: 80px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+.footer-heading { 
+    color: #fee5a1;
+    font-size: 1.125rem;
+    margin-bottom: 1.25rem; 
+}
+
+.footer-links { 
+    list-style: none; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 0.75rem; 
+}
+
+.footer-links a { 
+    transition: color 0.2s; 
+}
+
+.footer-links a:hover { 
+    color: #fee5a1; 
+}
+
+.social-icons { 
+    display: flex; 
+    flex-direction: row; 
+    gap: 1rem; 
+    align-items: flex-start; 
+}
+
+.social-icons a img { 
+    width: 1.5rem; 
+    height: 1.5rem; 
+    object-fit: contain; 
+    transition: transform 0.2s ease; 
+}
+
+.social-icons a:hover img {
+    transform: scale(1.2); 
+}
+
+.footer-bottom { 
+    border-top: 1px solid rgba(255,255,255,0.1); 
+    padding-top: 1.25rem; 
+    max-width: 75rem; 
+    margin: 0 auto; 
+}
+.footer-legal-links { list-style: none; display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: 0.8rem; color: #aaa; }
+
+/* Адоптивность (Для шапки и подвала) */
+@media (max-width: 1100px) {
+    .footer-container { flex-wrap: wrap; }
+    .footer-column { min-width: 45%; }
+}
+
+@media (max-width: 768px) {
+    body { padding-left: 0; padding-top: var(--header-height); }
+    .sidebar, .main-nav { display: none; }
+    
+    .main-footer { padding: 2rem 1.5rem; padding-left: 1.5rem; }
+    .footer-container { flex-direction: column; }
+    .footer-legal-links { flex-direction: column; gap: 0.5rem; }
+}
