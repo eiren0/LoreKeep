@@ -365,12 +365,13 @@ html {
 }
 
 .char-tab-content {
+    position: relative; /* Чтобы иконки позиционировались внутри него */
     background-color: #f9f9f9;
     padding: 1.5rem; 
     border-radius: 0.625rem;
-    flex-grow: 1; /* Занимает всё оставшееся место внизу */
-    overflow-y: auto; /* Включает вертикальную прокрутку, если текст не влезает */
-    max-height: 600px; 
+    flex-grow: 1;        
+    overflow-y: auto;    
+    max-height: 600px;   
     scrollbar-width: thin; 
     scrollbar-color: #d92b4b #f0f0f0;
 }
@@ -399,6 +400,14 @@ html {
     justify-content: space-between; 
     align-items: center; 
     margin-bottom: 1rem; 
+    
+    /* ВОТ ГЛАВНЫЕ СТРОКИ ДЛЯ ЗАКРЕПЛЕНИЯ */
+    position: sticky; 
+    top: 0; /* Прилипает к самому верху контейнера при скролле */
+    background-color: #f9f9f9; /* Фон, чтобы текст не просвечивал сквозь иконки при прокрутке */
+    z-index: 10; /* Чтобы иконки были поверх текста */
+    padding-top: 10px; /* Небольшой отступ сверху */
+    padding-bottom: 10px; /* Небольшой отступ снизу */
 }
 
 .tab-header h3 { 
@@ -406,11 +415,13 @@ html {
     color: #333; 
 }
 
-.tab-actions span { 
-    font-size: 1.25rem; 
-    margin-left: 0.625rem; 
-    cursor: pointer; 
+/* 3. Заголовок внутри текста, чтобы он не заезжал под иконки */
+.tab-inner-title {
+    font-size: 1.5rem; 
+    color: #333;
+    margin-bottom: 1rem;
 }
+
 
 /* Общий класс для всех SVG-иконок */
 .btn-icon {
@@ -421,7 +432,7 @@ html {
 }
 
 /* Чтобы иконки не были синими ссылками */
-.char-actions button, .tab-actions button {
+ .tab-actions button {
     background: transparent;
     border: none;
     cursor: pointer;
@@ -434,8 +445,7 @@ html {
 }
 
 /* Эффект при наведении на кнопку с иконкой */
-.char-actions button:hover, 
-.tab-actions button:hover {
+.char-actions button:hover {
     opacity: 0.7;
 }
 

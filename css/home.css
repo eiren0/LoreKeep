@@ -88,8 +88,11 @@
     text-align: center; 
     display: flex; 
     flex-direction: column; 
+    /* Добавляем плавный переход для всей карточки */
+    transition: transform 0.3s ease;
 }
 
+/* Картинка внутри карточки */
 .card-image, .card-image-placeholder {
     width: 100%; 
     aspect-ratio: 3 / 4; 
@@ -102,7 +105,10 @@
     background-color: #e0e0e0; 
     color: #888; 
     font-size: 20px;
-    transition: transform 0.3s, box-shadow 0.3s;
+    
+    /* Плавные переходы для эффектов */
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                box-shadow 0.4s ease;
 }
 
 .character-card:hover .card-image, .character-card:hover .card-image-placeholder {
@@ -113,6 +119,27 @@
 .card-title { 
     font-size: 16px; 
     color: #333333; 
+    font-weight: 500;
+    /* Плавный переход цвета текста */
+    transition: color 0.3s ease;
+}
+
+/* 1. Карточка целиком чуть-чуть поднимается */
+.character-card:hover {
+    transform: translateY(-5px);
+}
+
+/* 2. Картинка увеличивается (zoom) и появляется тень */
+.character-card:hover .card-image,
+.character-card:hover .card-image-placeholder {
+    transform: scale(1.03); /* Увеличение на 3% */
+    box-shadow: 0 15px 30px rgba(217, 43, 75, 0.2); /* Красноватая тень */
+}
+
+/* 3. Текст внизу подсвечивается красным */
+.character-card:hover .card-title {
+    color: #d92b4b; /* Твой фирменный красный */
+    font-weight: 700; /* Текст становится чуть жирнее для акцента */
 }
 
 /* Hot News */
@@ -311,8 +338,8 @@
 
 .fandom-card { 
     text-align: center; 
-    transition: transform 0.3s ease; /* Плавная анимация для всей карточки */
-    cursor: pointer; /* Курсор в виде руки при наведении */
+    transition: transform 0.3s ease; 
+    cursor: pointer; 
 }
 
 .fandom-image, .fandom-image-placeholder {
@@ -326,22 +353,28 @@
     justify-content: center;
     background: #e0e0e0; 
     color: #888;
-    transition: box-shadow 0.3s ease;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                box-shadow 0.4s ease;
 }
 
 /* Эффект при наведении на карточку */
 .fandom-card:hover {
-    transform: translateY(-8px); /* Приподнимаем карточку вверх */
+    transform: translateY(-5px); 
 }
 
-/* Тень появляется у картинки при наведении на карточку */
 .fandom-card:hover .fandom-image {
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
 .fandom-name { 
     font-weight: bold; 
     font-size: 18px; 
+    transition: color 0.3s ease;
+}
+
+.fandom-card:hover .fandom-name {
+    color: #d92b4b; /* Имя персонажа становится красным */
 }
 
 .fandom-source { 
